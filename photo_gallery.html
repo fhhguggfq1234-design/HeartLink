@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet">
+    <style>
+        .slide-container {
+            width: 1280px;
+            min-height: 720px; /* keep as required */
+            background-color: #E0F7FA;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+        }
+        .header-area {
+            padding-top: 40px; /* MUST NOT change */
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .slide-title {
+            font-weight: 900;
+            font-size: 48px;
+            color: #006064;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 8px; /* reduced gap to save height */
+            padding-top: 12px; /* reduced padding to save height */
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .gallery-card {
+            background-color: white;
+            border: 2px solid #006064;
+            position: relative;
+        }
+        /* reduced card heights and inner padding to shrink overall layout */
+        .card-1 { grid-column: span 5; min-height: 300px; padding-top: 8px; padding-left: 20px; padding-right: 20px; }
+        .card-2 { grid-column: span 7; min-height: 160px; padding-top: 8px; padding-left: 20px; padding-right: 20px; }
+        .card-3 { grid-column: span 7; min-height: 140px; padding-top: 8px; padding-left: 20px; padding-right: 20px; margin-top: 0; }
+        
+        .accent-circle {
+            width: 24px;
+            height: 24px;
+            background-color: #FF5252;
+            border-radius: 50%;
+            position: absolute;
+            top: -12px;
+            right: -12px;
+            z-index: 5;
+        }
+        .card-title {
+            font-weight: 900;
+            font-size: 28px;
+            color: #006064;
+            margin-bottom: 12px;
+        }
+        .card-body {
+            font-weight: 400;
+            font-size: 20px;
+            color: #00363A;
+            line-height: 1.6;
+        }
+        .placeholder-img {
+            width: 100%;
+            height: 96px; /* reduced image height */
+            background-color: #E0F7FA;
+            border: 2px solid #006064;
+            margin-top: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #006064;
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header-area">
+            <h2 class="slide-title">معرض الصور: توثيق اللحظات الغالية بصرياً</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-card card-1">
+                <div class="accent-circle"></div>
+                <h3 class="card-title">التوثيق البصري</h3>
+                <p class="card-body">
+                    يتضمن الموقع قسماً مخصصاً لعرض الصور المشتركة بجودة عالية، حيث يتم تنظيمها في ألبوم رقمي أنيق يحكي قصة العلاقة من خلال العدسة.
+                </p>
+                <div class="placeholder-img">ذكرياتنا الغالية</div>
+            </div>
+            <div class="gallery-card card-2">
+                <div class="accent-circle"></div>
+                <h3 class="card-title">التعليقات الشخصية</h3>
+                <p class="card-body">
+                    إمكانية إضافة نصوص تصف كل صورة (مثل "أحلى صدفة في عمري")، مما يحول المعرض إلى سجل تاريخي حي ومؤثر.
+                </p>
+            </div>
+            <div class="gallery-card card-3">
+                <div class="accent-circle"></div>
+                <h3 class="card-title">عالم خاص</h3>
+                <p class="card-body">
+                    إنشاء ألبوم رقمي يمكن الرجوع إليه في أي وقت ومن أي مكان، مما يضمن بقاء هذه اللحظات محفوظة للأبد.
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

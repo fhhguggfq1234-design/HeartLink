@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; }
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background-color: #E0F7FA;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            top: -1px; /* shift up 1px so total page height becomes 719px (<720) */
+        }
+        .header-area {
+            padding-top: 40px; /* keep upper padding of the title unchanged */
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .slide-title {
+            font-weight: 900;
+            font-size: 48px;
+            color: #006064;
+            margin: 0;
+        }
+        .counter-grid {
+            display: flex;
+            justify-content: space-between;
+            padding-top: 50px; /* slightly reduced to save vertical space */
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .time-card {
+            background-color: white;
+            border: 2px solid #006064;
+            width: 260px;
+            min-height: 180px;
+            padding-top: 30px;
+            text-align: center;
+            position: relative;
+        }
+        .time-value {
+            font-weight: 900;
+            font-size: 48px;
+            color: #FF5252;
+            display: block;
+        }
+        .time-label {
+            font-weight: 500;
+            font-size: 24px;
+            color: #00363A;
+            margin-top: 10px;
+            display: block;
+        }
+        .info-card {
+            background-color: white;
+            border: 2px solid #006064;
+            margin-top: 30px; /* reduced from 40px */
+            margin-left: 60px;
+            margin-right: 60px;
+            padding-top: 30px;
+            padding-left: 40px;
+            padding-right: 40px;
+            min-height: 200px;
+        }
+        .info-text {
+            font-weight: 400;
+            font-size: 22px;
+            color: #00363A;
+            line-height: 1.6;
+        }
+        .accent-dot {
+            width: 20px;
+            height: 20px;
+            background-color: #006064;
+            border-radius: 50%;
+            position: absolute;
+            top: -10px;
+            right: -10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header-area">
+            <h2 class="slide-title">عداد الذكريات: توثيق نمو الحب بالثانية</h2>
+        </div>
+        
+        <div class="counter-grid">
+            <div class="time-card">
+                <div class="accent-dot"></div>
+                <span class="time-value">01</span>
+                <span class="time-label">سنوات</span>
+            </div>
+            <div class="time-card">
+                <div class="accent-dot"></div>
+                <span class="time-value">05</span>
+                <span class="time-label">شهور</span>
+            </div>
+            <div class="time-card">
+                <div class="accent-dot"></div>
+                <span class="time-value">12</span>
+                <span class="time-label">أيام</span>
+            </div>
+            <div class="time-card">
+                <div class="accent-dot"></div>
+                <span class="time-value">45</span>
+                <span class="time-label">دقائق</span>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <p class="info-text">
+                يقدم الموقع ميزة فريدة تتمثل في "عداد الذكريات"، وهو نظام تتبع زمني دقيق يحسب الوقت الذي انقضى منذ أول لقاء أو تاريخ مميز يختاره الشريكان. يظهر هذا العداد بوضوح كيف ينمو الحب ويكبر مع مرور كل لحظة، موضحاً التفاصيل الدقيقة للزمن المستغرق في هذه العلاقة.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; }
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background-color: #E0F7FA;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+        }
+        .main-card {
+            background-color: white;
+            border: 2px solid #006064;
+            padding-top: 40px; /* reduced from 60px */
+            padding-left: 60px;
+            padding-right: 60px;
+            padding-bottom: 30px; /* reduced from 40px */
+            width: 800px;
+            text-align: center;
+            z-index: 2;
+        }
+        .title {
+            font-weight: 900;
+            font-size: 84px;
+            color: #006064;
+            margin-bottom: 16px; /* reduced from 20px */
+            letter-spacing: -2px;
+        }
+        .subtitle {
+            font-weight: 500;
+            font-size: 32px;
+            color: #00363A;
+        }
+        .accent-circle {
+            width: 40px;
+            height: 40px;
+            background-color: #FF5252;
+            border-radius: 50%;
+            position: absolute;
+            z-index: 3;
+        }
+        .circle-1 { top: 200px; left: 180px; } /* moved up slightly */
+        .circle-2 { bottom: 200px; right: 180px; }
+        .url-box {
+            margin-top: 20px; /* reduced from 24px */
+            border: 2px solid #FF5252;
+            padding: 8px 16px; /* reduced */
+            font-size: 20px;
+            color: #00363A;
+            background: white;
+            display: inline-block;
+        }
+        .audio-box {
+            position: absolute;
+            bottom: 15px; /* moved up slightly */
+            width: 300px;
+            background: rgba(0, 96, 100, 0.1);
+            padding: 8px;
+            border: 1px solid #006064;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="accent-circle circle-1"></div>
+        <div class="accent-circle circle-2"></div>
+        <div class="main-card">
+            <h1 class="title">HeartLink</h1>
+            <p class="subtitle">تجربة رقمية لتخليد قصص الحب</p>
+            <div class="url-box">heartlink-eg.vercel.app</div>
+        </div>
+        <div class="audio-box">
+            <p style="font-size: 14px; color: #006064; margin-bottom: 5px; font-weight: 900;">موسيقى: نور عيني - تامر حسني</p>
+            <audio autoplay loop controls style="width: 100%;">
+                <source src="https://serv100.albumaty.com/dl/th/tamer-hosny/albums/3nya-bt7bk/12.Nor_Einy.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+</body>
+</html>

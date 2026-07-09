@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; }
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background-color: #E0F7FA;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+        }
+        .header-area {
+            padding-top: 40px; /* keep upper padding unchanged */
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .slide-title {
+            font-weight: 900;
+            font-size: 48px;
+            color: #006064;
+            margin: 0;
+        }
+        .main-content {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 16px; /* reduced gap */
+            padding-top: 20px; /* reduced padding to save height */
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .feature-card {
+            background-color: white;
+            border: 2px solid #006064;
+            padding-top: 16px; /* reduced padding */
+            padding-left: 20px;
+            padding-right: 20px;
+            min-height: 300px; /* reduced min-height */
+            position: relative;
+        }
+        .accent-dot {
+            width: 24px;
+            height: 24px;
+            background-color: #FF5252;
+            border-radius: 50%;
+            position: absolute;
+            top: -12px;
+            right: -12px;
+        }
+        .card-title {
+            font-weight: 900;
+            font-size: 32px;
+            color: #006064;
+            margin-bottom: 12px;
+        }
+        .card-text {
+            font-weight: 400;
+            font-size: 22px;
+            color: #00363A;
+            line-height: 1.5;
+        }
+        .sub-grid {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            gap: 12px;
+        }
+        .small-card {
+            background-color: white;
+            border: 2px solid #FF5252;
+            padding-top: 12px;
+            padding-left: 16px;
+            padding-right: 16px;
+            min-height: 140px; /* reduced from 150 */
+        }
+        .small-title {
+            font-weight: 900;
+            font-size: 24px;
+            color: #006064;
+            margin-bottom: 8px;
+        }
+        .audio-player {
+            margin-top: 12px;
+            background: #006064;
+            padding: 8px;
+            color: white;
+            text-align: center;
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header-area">
+            <h2 class="slide-title">الموسيقى التصويرية: لغة القلوب التي لا تنتهي</h2>
+        </div>
+        <div class="main-content">
+            <div class="feature-card">
+                <div class="accent-dot"></div>
+                <h3 class="card-title">التجربة السمعية الغامرة</h3>
+                <p class="card-text">
+                    لزيادة التأثير العاطفي، تم تفعيل تشغيل أغنية <span style="color: #FF5252; font-weight: 900;">"نور عيني"</span> لتامر حسني تلقائياً. تُضفي هذه الموسيقى أجواءً دافئة وتكمل العناصر البصرية.
+                </p>
+                <div class="audio-player">
+                    جاري تشغيل: نور عيني - تامر حسني
+                    <audio autoplay loop controls style="width: 100%; margin-top: 8px;">
+                        <source src="https://serv100.albumaty.com/dl/th/tamer-hosny/albums/3nya-bt7bk/12.Nor_Einy.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+            <div class="sub-grid">
+                <div class="small-card">
+                    <h4 class="small-title">خلق الأجواء</h4>
+                    <p class="card-text" style="font-size: 18px;">الموسيقى تمنح التصفح طابعاً حميمياً، محوّلة الصفحة إلى ذكرى أقرب إلى القلب.</p>
+                </div>
+                <div class="small-card">
+                    <h4 class="small-title">التكامل الفني</h4>
+                    <p class="card-text" style="font-size: 18px;">دمج الصوت بالصور والأنيميشن يخلق وحدة حسية تخاطب العاطفة بفعالية.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

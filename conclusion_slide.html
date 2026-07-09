@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; }
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background-color: #E0F7FA;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .main-card {
+            background-color: white;
+            border: 2px solid #006064;
+            width: 850px;
+            padding-top: 50px; /* keep title upper padding */
+            padding-left: 30px;
+            padding-right: 30px;
+            min-height: 300px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        .accent-circle {
+            width: 50px;
+            height: 50px;
+            background-color: #FF5252;
+            border-radius: 50%;
+            position: absolute;
+            top: -25px;
+            right: -25px;
+            z-index: 3;
+        }
+        .conclusion-title {
+            font-weight: 900;
+            font-size: 48px;
+            color: #006064;
+            margin-bottom: 24px;
+        }
+        .conclusion-text {
+            font-weight: 400;
+            font-size: 24px;
+            color: #00363A;
+            line-height: 1.6;
+        }
+        .cta-card {
+            background-color: #006064;
+            border: 2px solid #FF5252;
+            margin-top: 20px; /* reduced spacing to compress layout */
+            padding-top: 16px;
+            padding-left: 40px;
+            padding-right: 40px;
+            min-height: 80px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .cta-text {
+            color: white;
+            font-weight: 900;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .cta-url {
+            color: #FF5252;
+            font-weight: 500;
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="main-card">
+            <div class="accent-circle"></div>
+            <h2 class="conclusion-title">التكنولوجيا في خدمة المشاعر</h2>
+            <p class="conclusion-text">
+                تمثل HeartLink نموذجاً لكيفية تسخير الأكواد البرمجية لخدمة القلب. إن الذكريات الرقمية تتميز بأنها لا تبهت بمرور الزمن، مما يجعلها هدية مثالية ومستدامة تخلد أصدق اللحظات الإنسانية.
+            </p>
+        </div>
+        
+        <div class="cta-card">
+            <p class="cta-text">ابدأ بتوثيق قصة حبك اليوم</p>
+            <p class="cta-url">heartlink-eg.vercel.app</p>
+        </div>
+    </div>
+</body>
+</html>

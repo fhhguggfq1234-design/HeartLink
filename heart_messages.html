@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; }
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background-color: #E0F7FA;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+        }
+        .header-area {
+            padding-top: 40px; /* keep upper padding */
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .slide-title {
+            font-weight: 900;
+            font-size: 48px;
+            color: #006064;
+            margin: 0;
+        }
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 16px; /* reduced gap */
+            padding-top: 24px; /* reduced from 40px */
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .message-card {
+            background-color: white;
+            border: 2px solid #006064;
+            padding-top: 12px; /* reduced */
+            padding-left: 14px;
+            padding-right: 14px;
+            min-height: 260px; /* reduced from 300px */
+            position: relative;
+        }
+        .card-1 { margin-top: 0px; }
+        .card-2 { margin-top: 20px; } /* reduced stagger */
+        .card-3 { margin-top: 40px; }
+        
+        .accent-circle {
+            width: 24px;
+            height: 24px;
+            background-color: #FF5252;
+            border-radius: 50%;
+            position: absolute;
+            top: -12px;
+            right: -12px;
+        }
+        .message-text {
+            font-weight: 900;
+            font-size: 24px;
+            color: #006064;
+            margin-bottom: 12px; /* reduced */
+            line-height: 1.4;
+        }
+        .message-desc {
+            font-weight: 400;
+            font-size: 18px;
+            color: #00363A;
+            line-height: 1.6;
+            margin: 0;
+        }
+        .table-container {
+            padding-top: 12px; /* reduced from 20px */
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border: 2px solid #006064;
+        }
+        th, td {
+            border: 1px solid #006064;
+            padding-top: 10px;
+            padding-left: 12px;
+            padding-right: 12px;
+            text-align: right;
+            font-size: 18px;
+        }
+        th {
+            background-color: #006064;
+            color: white;
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header-area">
+            <h2 class="slide-title">رسائل القلب: كلمات تبقى للأبد</h2>
+        </div>
+        <div class="grid-layout">
+            <div class="message-card card-1">
+                <div class="accent-circle"></div>
+                <p class="message-text">"أنتِ أجمل نعمة في حياتي"</p>
+                <p class="message-desc">رسالة تعبر عن الامتنان والتقدير العميق لوجود الشريك.</p>
+            </div>
+            <div class="message-card card-2">
+                <div class="accent-circle"></div>
+                <p class="message-text">"كل يوم حبك بيزيد في قلبي"</p>
+                <p class="message-desc">تأكيد على استمرارية ونمو المشاعر مع مرور الوقت.</p>
+            </div>
+            <div class="message-card card-3">
+                <div class="accent-circle"></div>
+                <p class="message-text">"ملكة قلبي للأبد"</p>
+                <p class="message-desc">وعد بالالتزام والوفاء الأبدي للشريك.</p>
+            </div>
+        </div>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>نوع الرسالة</th>
+                        <th>المعنى العاطفي</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>رسائل الامتنان</td>
+                        <td>تعزيز الشعور بالقيمة والتقدير المتبادل</td>
+                    </tr>
+                    <tr>
+                        <td>رسائل الالتزام</td>
+                        <td>بناء الثقة والأمان في العلاقة المستقبيلة</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

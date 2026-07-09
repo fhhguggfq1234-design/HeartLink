@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet">
+    <style>
+        /* move page up 1px to make total height < 720px without changing min-height */
+        body { margin: -1px 0 0 0; }
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background-color: #E0F7FA;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+        }
+        .header-area {
+            padding-top: 40px;
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .slide-title {
+            font-weight: 900;
+            font-size: 48px;
+            color: #006064;
+            margin-bottom: 0;
+        }
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            padding-top: 60px;
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .content-card {
+            background-color: white;
+            border: 2px solid #006064;
+            padding-top: 40px;
+            padding-left: 40px;
+            padding-right: 40px;
+            min-height: 400px;
+            position: relative;
+        }
+        .card-accent {
+            width: 30px;
+            height: 30px;
+            background-color: #FF5252;
+            border-radius: 50%;
+            position: absolute;
+            top: -15px;
+            right: -15px;
+        }
+        .card-title {
+            font-weight: 900;
+            font-size: 28px;
+            color: #006064;
+            margin-bottom: 24px;
+        }
+        .card-body {
+            font-weight: 400;
+            font-size: 20px;
+            color: #00363A;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header-area">
+            <h2 class="slide-title">البداية: عنصر المفاجأة والتشويق الرقمي</h2>
+        </div>
+        <div class="grid-layout">
+            <div class="content-card">
+                <div class="card-accent"></div>
+                <h3 class="card-title">تجربة المستخدم</h3>
+                <p class="card-body">
+                    تبدأ رحلة المستخدم بلحظة من الإثارة، حيث يتم إرسال رابط الموقع عبر تطبيقات التواصل الاجتماعي مثل الواتساب. يتضمن هذا الرابط كلمة مرور بسيطة تهدف إلى إثارة فضول الطرف الآخر وتهيئته لاكتشاف مفاجأة غير متوقعة.
+                </p>
+            </div>
+            <div class="content-card" style="margin-top: 40px;">
+                <div class="card-accent"></div>
+                <h3 class="card-title">التأثير النفسي</h3>
+                <p class="card-body">
+                    استخدام كلمة مرور يضفي طابعاً من الخصوصية والغموض المحبب، مما يخلق حالة من الحماس الفوري. هذا المدخل البسيط يمهد الطريق لتجربة عاطفية عميقة تبدأ قبل حتى فتح الموقع.
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

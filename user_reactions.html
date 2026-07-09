@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1"></script>
+    <style>
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background-color: #E0F7FA;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+        }
+        .header-area {
+            padding-top: 40px;
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .slide-title {
+            font-weight: 900;
+            font-size: 48px;
+            color: #006064;
+            margin: 0;
+        }
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 30px;
+            padding-top: 40px;
+            padding-left: 60px;
+            padding-right: 60px;
+        }
+        .main-card {
+            background-color: white;
+            border: 2px solid #006064;
+            padding-top: 30px;
+            padding-left: 30px;
+            padding-right: 30px;
+            min-height: 450px;
+            position: relative;
+        }
+        .accent-circle {
+            width: 24px;
+            height: 24px;
+            background-color: #FF5252;
+            border-radius: 50%;
+            position: absolute;
+            top: -12px;
+            left: -12px;
+        }
+        .card-title {
+            font-weight: 900;
+            font-size: 28px;
+            color: #006064;
+            margin-bottom: 20px;
+        }
+        .card-body {
+            font-weight: 400;
+            font-size: 20px;
+            color: #00363A;
+            line-height: 1.6;
+        }
+        .side-stack {
+            display: grid;
+            grid-template-rows: auto auto;
+            gap: 20px;
+        }
+        .reaction-card {
+            background-color: white;
+            border: 2px solid #FF5252;
+            padding-top: 20px;
+            padding-left: 24px;
+            padding-right: 24px;
+            min-height: 150px;
+        }
+        .chart-card {
+            background-color: white;
+            border: 2px solid #006064;
+            padding-top: 20px;
+            padding-left: 20px;
+            padding-right: 20px;
+            min-height: 280px;
+        }
+        .quote {
+            font-style: italic;
+            font-weight: 500;
+            color: #006064;
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header-area">
+            <h2 class="slide-title">ردود الفعل: قياس الأثر العاطفي للابتكار التقني</h2>
+        </div>
+        <div class="grid-layout">
+            <div class="main-card">
+                <div class="accent-circle"></div>
+                <h3 class="card-title">تحليل الأثر العاطفي</h3>
+                <p class="card-body">
+                    أثبتت تجربة HeartLink نجاحها من خلال ردود الفعل الإيجابية الواسعة التي يظهرها الطرف المستلم. تساهم هذه اللفتة التقنية المبتكرة في تعزيز الروابط العاطفية وزيادة مشاعر الامتنان والتقدير، مما يؤكد أن التكنولوجيا يمكن أن تكون وسيلة فعالة للتعبير عن أصدق المشاعر الإنسانية.
+                </p>
+                <p class="card-body" style="margin-top: 20px;">
+                    يتم قياس النجاح من خلال التفاعل الفوري عبر تطبيقات التواصل، حيث يعبر المستخدمون عن دهشتهم وسعادتهم بالاهتمام بالتفاصيل الدقيقة التي تعكس عمق العلاقة.
+                </p>
+            </div>
+            <div class="side-stack">
+                <div class="reaction-card">
+                    <h4 class="card-title" style="font-size: 22px;">صوت المستخدم</h4>
+                    <p class="quote">"الله جميل أوي.. بجد شكراً على المفاجأة دي"</p>
+                </div>
+                <div class="chart-card">
+                    <h4 class="card-title" style="font-size: 22px;">مؤشرات الرضا</h4>
+                    <div style="height: 180px;">
+                        <canvas id="satisfactionChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        const ctx = document.getElementById('satisfactionChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['السعادة', 'المفاجأة', 'الخصوصية', 'التخصيص'],
+                datasets: [{
+                    label: 'نسبة الرضا %',
+                    data: [95, 90, 98, 92],
+                    backgroundColor: '#006064',
+                    borderColor: '#006064',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: { beginAtZero: true, max: 100 }
+                },
+                plugins: {
+                    legend: { display: false }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

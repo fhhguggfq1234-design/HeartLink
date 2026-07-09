@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap" rel="stylesheet">
+    <style>
+        .slide-container {
+            width: 1280px;
+            min-height: 700px;
+            background-color: #E0F7FA;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .header-area {
+            position: absolute;
+            top: 40px; /* keep title top padding unchanged */
+            right: 60px;
+            left: 60px;
+        }
+        .slide-title {
+            font-weight: 900;
+            font-size: 48px;
+            color: #006064;
+            margin: 0;
+        }
+        .message-card {
+            background-color: white;
+            border: 2px solid #006064;
+            width: 880px;
+            min-height: 300px;
+            padding-top: 20px;
+            padding-left: 30px;
+            padding-right: 30px;
+            position: relative;
+            z-index: 2;
+        }
+        .accent-circle {
+            width: 36px;
+            height: 36px;
+            background-color: #FF5252;
+            border-radius: 50%;
+            position: absolute;
+            bottom: -5px;
+            left: -18px;
+            z-index: 3;
+        }
+        .card-header {
+            font-weight: 900;
+            font-size: 36px;
+            color: #006064;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #FF5252;
+            display: inline-block;
+            padding-bottom: 6px;
+        }
+        .card-body {
+            font-weight: 400;
+            font-size: 24px;
+            color: #00363A;
+            line-height: 1.6;
+            text-align: justify;
+        }
+        .highlight {
+            font-weight: 900;
+            color: #FF5252;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header-area">
+            <h2 class="slide-title">الرسالة الختامية: مشاعر بلا حدود</h2>
+        </div>
+        
+        <div class="message-card">
+            <div class="accent-circle"></div>
+            <h3 class="card-header">تعبير صادق عن الامتنان</h3>
+            <p class="card-body">
+                تأتي الرسالة الختامية كذروة للتجربة العاطفية، حيث تخصص صفحة كاملة لنص معبر يصف عمق المشاعر تجاه الشريك. تؤكد الكلمات أن الشريك ليس مجرد حبيب، بل هو <span class="highlight">الصديق، والسند، والأمان، والدنيا كلها</span>، بهدف ترك أثر عاطفي عميق يدوم.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
